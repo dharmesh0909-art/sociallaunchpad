@@ -1,7 +1,7 @@
 {
   "name": "sociallaunchpad-by-dharmesh-nilgade",
-  "version": "1.1.0",
-  "description": "SocialLaunchpad by Dharmesh Nilgade — the all-in-one social media studio for founders, startups, creators, agencies and small businesses, in any language. Brand profiles, posts for LinkedIn, Instagram, X, Facebook, Threads, YouTube, WhatsApp and Telegram, content calendars, carousels and image cards, reel and YouTube scripts, hook testing, ads copy, trend research, launch and supporter campaigns, social selling, community replies, analytics with a learning loop, and an approval-first autopilot. Publishes through your scheduler or your own browser, only after your yes.",
+  "version": "1.2.0",
+  "description": "SocialLaunchpad by Dharmesh Nilgade — the all-in-one social media studio for founders, startups, creators, agencies and small businesses, in any language. Brand profiles, posts for LinkedIn, Instagram, X, Facebook, Threads, YouTube, WhatsApp and Telegram, content calendars, carousels and image cards, reel and YouTube scripts, hook testing, ads copy, trend research, launch and supporter campaigns, social selling, community replies, its own analytics engine and dashboard, an hourly learning loop, AI images through Gemini or ChatGPT, editing of scheduled and live posts, and an approval-first autopilot. Publishes through your scheduler or your own browser, only after your yes.",
   "author": {
     "name": "Dharmesh Nilgade"
   },
@@ -9,15 +9,20 @@
   "keywords": [
     "ads",
     "agency",
+    "ai images",
+    "analytics dashboard",
     "autopilot",
     "build in public",
     "carousel",
+    "chatgpt",
     "content calendar",
     "creator",
     "crowdfunding",
+    "gemini",
     "hinglish",
     "instagram",
     "linkedin",
+    "post editor",
     "reels",
     "social media",
     "social selling",

@@ -9,7 +9,7 @@ Plugin files use `~~category` as a placeholder for whatever tool you connect in 
 |---|---|---|
 | Social scheduler / publisher | `~~social scheduler` | Posty, Ayrshare, Typefully (no Instagram), So-me Studio, Zapier |
 | Social analytics | `~~analytics` | Windsor.ai, Supermetrics, platform CSV exports |
-| Design / images | design connector | Any connected design or image tool; otherwise the built-in card renderer |
+| Design / images | design or image-generation connector | Any connected design or image-generation tool; otherwise Gemini or ChatGPT in your browser, or the built-in card renderer |
 | Browser | — | Claude in Chrome or Claude's built-in browser |
 
 WhatsApp: no scheduler publishes to it; the plugin gives WhatsApp texts with a one-tap wa.me share link, or opens WhatsApp Web in your browser for you to send.
