@@ -9,6 +9,6 @@ description: Writes and renders multi-slide carousels (Instagram, LinkedIn PDF) 
 2. Outline 5–10 slides: 1 hook slide (max 8 words), 3–8 value slides (one idea each, max 25 words), 1 CTA slide. Show the outline and get a quick OK.
 3. Render with the Pillow code in the `visual-cards` skill's `references/card-renderer.md` (write it to `make_cards.py` in the working folder), using brand colours from the profile:
    `python3 make_cards.py --spec slides.json --out ./carousel`
-   where slides.json is `{"size":"1080x1350","bg":"#hex","accent":"#hex","fg":"#hex","brand":"Name","slides":[{"title":"...","body":"..."}]}`. The script writes slide PNGs and `carousel.pdf` (for LinkedIn document posts). Install Pillow if missing.
+   Use the `split` template for the hook slide, `stat`/`checklist`/`bold` for value slides and `bold` or `gradient` for the CTA slide; add the brand logo and handle. Spec format is in the renderer file. The script writes slide PNGs and `carousel.pdf` (for LinkedIn document posts). Install Pillow if missing.
 4. Look at every slide image yourself; fix overflow, cramped text or low contrast, then re-render.
 5. Send the images/PDF to the user, write the caption with `post`, and publish only through the core flow after a yes.
