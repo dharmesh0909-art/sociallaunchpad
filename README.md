@@ -30,7 +30,7 @@ Nothing is ever published, scheduled, deleted or sent without your explicit "yes
 
 ## What this plugin runs, sends and fetches
 - **No server of its own, no tracking.** The plugin is instructions (skills) plus one local Python script.
-- **Local script:** `skills/visual-cards/scripts/make_cards.py` draws image cards and carousels on your own machine with the Pillow library and writes PNG/PDF files to a folder you choose. It makes no network calls.
+- **Image cards:** the visual-cards skill carries Pillow drawing code as text instructions. Claude writes it to a file in your working folder and runs it on your machine to draw PNG cards, carousels and a PDF. It makes no network calls.
 - **Web search:** the trend-research, supporter-campaign and content-calendar skills may ask Claude to search the web for current trends, holidays and platform availability, and cite the sources.
 - **Your connected tools:** if you connect a social scheduler or analytics tool, Claude uses that tool to preview, schedule or publish posts and to read your stats, and only after you say yes. The plugin does not send your data anywhere else.
 - **Files:** the brand-setup skill saves a `brand-profile.md` file in your working folder so other skills can reuse it.

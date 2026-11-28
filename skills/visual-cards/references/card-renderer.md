@@ -1,3 +1,8 @@
+# Card renderer (Pillow)
+
+Write this code to a temporary file in the working folder (for example `make_cards.py`), install Pillow if it is missing, and run it with `python3 make_cards.py --spec spec.json --out ./cards`. It draws on the user's machine only and makes no network calls.
+
+```python
 #!/usr/bin/env python3
 """Render branded social cards / carousel slides from a JSON spec. Needs Pillow."""
 import argparse, json, os, glob, textwrap
@@ -64,3 +69,4 @@ def render(spec, out):
 if __name__ == "__main__":
     a = argparse.ArgumentParser(); a.add_argument("--spec", required=True); a.add_argument("--out", default="cards")
     r = a.parse_args(); render(json.load(open(r.spec, encoding="utf-8")), r.out)
+```

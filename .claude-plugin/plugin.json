@@ -1,6 +1,6 @@
 {
   "name": "sociallaunchpad-by-dharmesh-nilgade",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "SocialLaunchpad by Dharmesh Nilgade — All-in-one social media studio for founders, startups, creators and small businesses: brand profile, posts for LinkedIn, Instagram, X, Facebook, Threads, WhatsApp and Telegram, content calendars, carousels and image cards, reel scripts, repurposing, trend research, launch and supporter campaigns, community replies and analytics reviews. Publishes through your social scheduler only after your approval.",
   "author": {
     "name": "Dharmesh Nilgade"
@@ -21,5 +21,6 @@
   ],
   "displayName": "SocialLaunchpad by Dharmesh Nilgade",
   "homepage": "https://github.com/dharmesh0909-art/sociallaunchpad",
-  "repository": "https://github.com/dharmesh0909-art/sociallaunchpad"
+  "repository": "https://github.com/dharmesh0909-art/sociallaunchpad",
+  "icon": ".claude-plugin/icon.png"
 }
