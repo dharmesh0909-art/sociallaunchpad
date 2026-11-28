@@ -1,0 +1,14 @@
+{
+  "name": "sociallaunchpad",
+  "description": "SocialLaunchpad by Dharmesh Nilgade — social media studio plugin for Claude.",
+  "owner": {
+    "name": "Dharmesh Nilgade"
+  },
+  "plugins": [
+    {
+      "name": "sociallaunchpad-by-dharmesh-nilgade",
+      "source": "./",
+      "description": "All-in-one social media studio: brand profile, multi-platform posts, calendars, carousels, reel scripts, campaigns, replies and analytics — publishes only after your approval."
+    }
+  ]
+}
